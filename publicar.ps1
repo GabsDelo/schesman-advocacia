@@ -18,7 +18,7 @@ $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $docs = Join-Path $root "docs"
 
 Write-Host ""
-Write-Host "Schesman Advocacia - publicacao em docs/" -ForegroundColor Cyan
+Write-Host "Escritorio de Advocacia - publicacao em docs/" -ForegroundColor Cyan
 Write-Host ""
 
 $files = @(

@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var AUTH_KEY = "schesman_admin_session";
+  var AUTH_KEY = "escritorio_admin_session";
 
   var state = {
     data: SiteStore.loadSiteData(),
@@ -168,7 +168,7 @@
     var shortName = brand.shortName || brand.name;
 
     var loginMonogram = $("#loginMonogram");
-    if (loginMonogram) loginMonogram.textContent = brand.monogram || "S";
+    if (loginMonogram) loginMonogram.textContent = brand.monogram || "E";
 
     var loginName = $("#loginBrandName");
     if (loginName) loginName.textContent = brand.name;
@@ -187,7 +187,7 @@
       if (brand.logoDataUrl) {
         sidebarMonogram.innerHTML = '<img src="' + esc(brand.logoDataUrl) + '" alt="" />';
       } else {
-        sidebarMonogram.textContent = brand.monogram || "S";
+        sidebarMonogram.textContent = brand.monogram || "E";
       }
     }
 
@@ -214,7 +214,7 @@
     if (state.data.brand.logoDataUrl) {
       preview.innerHTML = '<img src="' + esc(state.data.brand.logoDataUrl) + '" alt="Logo atual" />';
     } else {
-      preview.textContent = state.data.brand.monogram || "S";
+      preview.textContent = state.data.brand.monogram || "E";
     }
   }
 
@@ -1026,7 +1026,7 @@
 
   function exportBackup() {
     var payload = {
-      app: "schesman-advocacia",
+      app: "escritorio-advocacia",
       version: 1,
       exportedAt: new Date().toISOString(),
       site: SiteStore.clone(state.data),
@@ -1037,7 +1037,7 @@
     var date = new Date().toISOString().slice(0, 10);
     downloadBlob(
       new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }),
-      "backup-schesman-" + date + ".json"
+      "backup-escritorio-" + date + ".json"
     );
     showToast("Backup exportado. Guarde o arquivo em local seguro.");
   }

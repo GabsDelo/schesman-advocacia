@@ -3,14 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Schesman Advocacia — Advocacia & Consultoria Jurídica</title>
+    <title>Escritório de Advocacia — Advocacia & Consultoria Jurídica</title>
     <meta
       name="description"
       content="Atendimento jurídico personalizado para pessoas e empresas. Conheça as áreas de atuação do escritório e agende sua consulta presencial ou online."
     />
     <meta name="theme-color" content="#14263b" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Schesman Advocacia — Advocacia & Consultoria Jurídica" />
+    <meta property="og:title" content="Escritório de Advocacia — Advocacia & Consultoria Jurídica" />
     <meta
       property="og:description"
       content="Atendimento jurídico próximo, técnico e transparente. Agende sua consulta presencial ou online."
@@ -18,7 +18,7 @@
     <meta property="og:locale" content="pt_BR" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314263b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23b8935a' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314263b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23b8935a' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,7 +31,7 @@
       /* Aplica as cores personalizadas antes da renderização para evitar "flash". */
       document.documentElement.classList.add("js");
       try {
-        var stored = JSON.parse(localStorage.getItem("schesman_site_v1") || "{}");
+        var stored = JSON.parse(localStorage.getItem("escritorio_site_v1") || "{}");
         var theme = stored.theme || {};
         var root = document.documentElement;
         if (theme.primary) root.style.setProperty("--primary", theme.primary);
@@ -43,10 +43,10 @@
       {
         "@context": "https://schema.org",
         "@type": "LegalService",
-        "name": "Schesman Advocacia",
+        "name": "Escritório de Advocacia",
         "description": "Escritório de advocacia com atendimento personalizado para pessoas e empresas, presencial e online.",
         "telephone": "+55 11 99999-9999",
-        "email": "contato@schesman.adv.br",
+        "email": "contato@exemplo.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "São Paulo",
@@ -68,9 +68,9 @@
             <span data-icon="phone"></span>
             <span id="topPhone">(11) 99999-9999</span>
           </a>
-          <a id="topEmailLink" href="mailto:contato@schesman.adv.br">
+          <a id="topEmailLink" href="mailto:contato@exemplo.com">
             <span data-icon="mail"></span>
-            <span id="topEmail">contato@schesman.adv.br</span>
+            <span id="topEmail">contato@exemplo.com</span>
           </a>
           <span class="topbar__hours">
             <span data-icon="clock"></span>
@@ -80,9 +80,10 @@
         <a
           class="topbar__instagram"
           id="topInstagram"
-          href="https://www.instagram.com/schesmanadvocacia"
+          href="#"
           target="_blank"
           rel="noopener"
+          style="display: none"
         >
           <span data-icon="instagram"></span>
           <span>Instagram</span>
@@ -93,9 +94,9 @@
     <header class="site-header" id="siteHeader">
       <div class="container header__inner">
         <a class="brand" href="#inicio" id="brandLink" aria-label="Ir para o início">
-          <span class="brand__mark" id="brandMark"><span id="brandMonogram">S</span></span>
+          <span class="brand__mark" id="brandMark"><span id="brandMonogram">E</span></span>
           <span class="brand__text">
-            <strong id="brandName">Schesman Advocacia</strong>
+            <strong id="brandName">Escritório de Advocacia</strong>
             <small id="brandTagline">Advocacia &amp; Consultoria Jurídica</small>
           </span>
         </a>
@@ -159,9 +160,9 @@
             <span class="hero-art__watermark" data-icon="scale"></span>
             <div class="hero-art__panel">
               <span class="hero-art__kicker">Escritório de advocacia</span>
-              <span class="hero-art__monogram" id="heroMonogram">S</span>
+              <span class="hero-art__monogram" id="heroMonogram">E</span>
               <span class="hero-art__divider"></span>
-              <strong class="hero-art__name" id="heroArtName">Schesman Advocacia</strong>
+              <strong class="hero-art__name" id="heroArtName">Escritório de Advocacia</strong>
               <span class="hero-art__oab" id="heroOab">OAB/SP 000.000</span>
             </div>
             <div class="hero-art__card hero-art__card--top">
@@ -198,7 +199,7 @@
           </div>
           <div class="about__body reveal">
             <p id="aboutText1">
-              O Schesman Advocacia nasceu com o propósito de oferecer um atendimento jurídico
+              O escritório nasceu com o propósito de oferecer um atendimento jurídico
               próximo e transparente, unindo rigor técnico e sensibilidade para compreender cada
               história.
             </p>
@@ -486,11 +487,11 @@
                 <span class="contact__icon" data-icon="phone"></span>
                 <span><small>Telefone</small><strong id="contactPhone">(11) 99999-9999</strong></span>
               </a>
-              <a class="contact__item" id="contactEmailLink" href="mailto:contato@schesman.adv.br">
+              <a class="contact__item" id="contactEmailLink" href="mailto:contato@exemplo.com">
                 <span class="contact__icon" data-icon="mail"></span>
                 <span
                   ><small>E-mail</small><strong id="contactEmail"
-                    >contato@schesman.adv.br</strong
+                    >contato@exemplo.com</strong
                   ></span
                 >
               </a>
@@ -511,13 +512,13 @@
               <a id="contactWhatsapp" href="#" target="_blank" rel="noopener">
                 <span data-icon="whatsapp"></span> WhatsApp
               </a>
-              <a id="contactInstagram" href="#" target="_blank" rel="noopener">
+              <a id="contactInstagram" href="#" target="_blank" rel="noopener" style="display: none">
                 <span data-icon="instagram"></span> Instagram
               </a>
             </div>
           </div>
 
-          <aside class="instagram-card reveal">
+          <aside class="instagram-card reveal" hidden>
             <span class="instagram-card__icon" data-icon="instagram"></span>
             <span class="eyebrow eyebrow--light">Redes sociais</span>
             <h3>Acompanhe o escritório no Instagram</h3>
@@ -527,13 +528,13 @@
             <a
               class="btn btn--gold"
               id="instagramCardLink"
-              href="https://www.instagram.com/schesmanadvocacia"
+              href="#"
               target="_blank"
               rel="noopener"
             >
               Abrir Instagram <span data-icon="external-link"></span>
             </a>
-            <span class="instagram-card__handle" id="instagramHandle">@schesmanadvocacia</span>
+            <span class="instagram-card__handle" id="instagramHandle"></span>
           </aside>
         </div>
       </section>
@@ -544,10 +545,10 @@
         <div class="footer__brand">
           <div class="brand brand--footer">
             <span class="brand__mark brand__mark--footer" id="footerMark">
-              <span id="footerMonogram">S</span>
+              <span id="footerMonogram">E</span>
             </span>
             <span class="brand__text">
-              <strong id="footerName">Schesman Advocacia</strong>
+              <strong id="footerName">Escritório de Advocacia</strong>
               <small id="footerTagline">Advocacia &amp; Consultoria Jurídica</small>
             </span>
           </div>
@@ -570,8 +571,8 @@
           <h3>Atendimento</h3>
           <a href="#agendamento">Agendar consulta</a>
           <a id="footerWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
-          <a id="footerInstagram" href="#" target="_blank" rel="noopener">Instagram</a>
-          <a id="footerEmailLink" href="mailto:contato@schesman.adv.br">Enviar e-mail</a>
+          <a id="footerInstagram" href="#" target="_blank" rel="noopener" style="display: none">Instagram</a>
+          <a id="footerEmailLink" href="mailto:contato@exemplo.com">Enviar e-mail</a>
         </div>
 
         <div class="footer__col footer__col--contact">
@@ -587,7 +588,7 @@
       <div class="container footer__bottom">
         <p>
           © <span id="footerYear">2026</span>
-          <span id="footerLegalName">Schesman Advocacia</span>. Todos os direitos reservados.
+          <span id="footerLegalName">Escritório de Advocacia</span>. Todos os direitos reservados.
         </p>
         <p class="footer__legal">
           Este site tem caráter informativo, em conformidade com o Código de Ética da OAB.

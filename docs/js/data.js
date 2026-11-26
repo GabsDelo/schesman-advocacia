@@ -2,15 +2,15 @@
 (function () {
   "use strict";
 
-  var SITE_KEY = "schesman_site_v1";
-  var APPOINTMENTS_KEY = "schesman_appointments_v1";
+  var SITE_KEY = "escritorio_site_v1";
+  var APPOINTMENTS_KEY = "escritorio_appointments_v1";
 
   var DEFAULT_DATA = {
     version: 1,
     brand: {
-      name: "Schesman Advocacia",
-      shortName: "Schesman",
-      monogram: "S",
+      name: "Escritório de Advocacia",
+      shortName: "Escritório",
+      monogram: "E",
       tagline: "Advocacia & Consultoria Jurídica",
       oab: "OAB/SP 000.000",
       logoDataUrl: ""
@@ -23,9 +23,9 @@
     contact: {
       phone: "(11) 99999-9999",
       whatsapp: "5511999999999",
-      email: "contato@schesman.adv.br",
+      email: "contato@exemplo.com",
       address: "São Paulo — SP",
-      instagram: "https://www.instagram.com/schesmanadvocacia",
+      instagram: "",
       hours: "Segunda a sexta, das 9h às 18h"
     },
     hero: {
@@ -41,7 +41,7 @@
       eyebrow: "O escritório",
       title: "Tradição jurídica, visão contemporânea.",
       text1:
-        "O Schesman Advocacia nasceu com o propósito de oferecer um atendimento jurídico próximo e transparente, unindo rigor técnico e sensibilidade para compreender cada história.",
+        "O escritório nasceu com o propósito de oferecer um atendimento jurídico próximo e transparente, unindo rigor técnico e sensibilidade para compreender cada história.",
       text2:
         "Atuamos de forma preventiva e contenciosa, sempre com comunicação clara sobre cada etapa do processo. Nosso compromisso é construir soluções seguras, com ética e dedicação.",
       quote: "Cada caso é único. Por isso, cada estratégia também deve ser.",

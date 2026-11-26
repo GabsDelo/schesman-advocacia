@@ -123,7 +123,7 @@
     if (data.brand.logoDataUrl) {
       element.innerHTML = '<img src="' + esc(data.brand.logoDataUrl) + '" alt="" />';
     } else {
-      element.textContent = fallback || "S";
+      element.textContent = fallback || "E";
     }
   }
 
@@ -337,6 +337,9 @@
 
     var instagramCard = $(".instagram-card");
     if (instagramCard) instagramCard.hidden = !instagram;
+
+    var contactGrid = $(".contact__grid");
+    if (contactGrid) contactGrid.classList.toggle("contact__grid--single", !instagram);
 
     var handleElement = $("#instagramHandle");
     if (handleElement) {
@@ -895,7 +898,7 @@
     var lines = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Schesman Advocacia//Agendamento//PT-BR",
+      "PRODID:-//Escritório de Advocacia//Agendamento//PT-BR",
       "CALSCALE:GREGORIAN",
       "BEGIN:VEVENT",
       "UID:" + appointment.id + "@agendamento",

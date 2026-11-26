@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title Schesman Advocacia - Servidor local
+title Escritorio de Advocacia - Servidor local
 
 set "PYTHON="
 py -3 --version >nul 2>nul
@@ -24,7 +24,7 @@ goto :check_port
 set "URL=http://localhost:%PORT%"
 echo.
 echo ============================================================
-echo   Schesman Advocacia - site local
+echo   Escritorio de Advocacia - site local
 echo ============================================================
 echo.
 echo   Site:   %URL%

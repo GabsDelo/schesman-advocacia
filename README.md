@@ -1,4 +1,4 @@
-# Schesman Advocacia — site institucional
+# Escritório de Advocacia — site institucional
 
 Site institucional para escritório de advocacia, com página pública, agendamento online e painel administrativo para o próprio escritório editar o conteúdo.
 
@@ -12,9 +12,11 @@ O projeto foi feito apenas com **HTML, CSS e JavaScript**, sem back-end e sem ba
 
 > **Publicação desativada em 19/11/2026.** O site foi retirado do ar enquanto o retorno do cliente é aguardado. O código, os arquivos e o histórico continuam no repositório. Para reativar, veja a seção 7.
 
-- **Último endereço:** https://gabsdelo.github.io/schesman-advocacia/ (fora do ar)
-- **Repositório:** https://github.com/GabsDelo/schesman-advocacia
+- **Endereço de publicação:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
+- **Repositório:** `https://github.com/SEU-USUARIO/SEU-REPOSITORIO`
 - **Origem da publicação:** branch `main`, pasta `docs/` (quando ativada)
+
+> Substitua `SEU-USUARIO` e `SEU-REPOSITORIO` pelos dados do repositório que será usado.
 
 A pasta `docs/` contém apenas a versão pública do site. O painel administrativo (`admin.html`) **não é publicado**, para não expor a área restrita. O painel continua disponível localmente pelo `iniciar-site.bat`.
 
@@ -89,17 +91,17 @@ As alterações de conteúdo só são aplicadas ao site depois de clicar em **Sa
 
 - Formatos aceitos: PNG, JPG, WEBP ou SVG.
 - Tamanho máximo: **400 KB**.
-- Se nenhuma logo for enviada, o site usa o monograma configurado (por padrão, “S”).
+- Se nenhuma logo for enviada, o site usa o monograma configurado (por padrão, “E”).
 
 ### Instagram
 
 Cole o link completo do perfil, por exemplo:
 
 ```text
-https://www.instagram.com/schesmanadvocacia
+https://www.instagram.com/seu-escritorio
 ```
 
-Também é aceito apenas `@schesmanadvocacia` ou `instagram.com/schesmanadvocacia` — o site normaliza o endereço. Se o campo ficar vazio, os botões e o cartão do Instagram são ocultados.
+Também é aceito apenas `@seu-escritorio` ou `instagram.com/seu-escritorio` — o site normaliza o endereço. Se o campo ficar vazio, os botões e o cartão do Instagram são ocultados.
 
 ### Cores
 
@@ -189,9 +191,9 @@ site juridico/
 
 Chaves usadas no navegador:
 
-- `schesman_site_v1` — conteúdo e configurações do site;
-- `schesman_appointments_v1` — agendamentos;
-- `schesman_admin_session` — sessão do painel (sessionStorage).
+- `escritorio_site_v1` — conteúdo e configurações do site;
+- `escritorio_appointments_v1` — agendamentos;
+- `escritorio_admin_session` — sessão do painel (sessionStorage).
 
 ---
 
@@ -199,8 +201,8 @@ Chaves usadas no navegador:
 
 O site está publicado no **GitHub Pages**:
 
-- **URL:** https://gabsdelo.github.io/schesman-advocacia/
-- **Repositório:** https://github.com/GabsDelo/schesman-advocacia
+- **URL:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
+- **Repositório:** `https://github.com/SEU-USUARIO/SEU-REPOSITORIO`
 - **Configuração:** branch `main`, pasta `/docs`
 
 Para atualizar o site publicado:
@@ -280,7 +282,7 @@ Para voltar ao conteúdo padrão:
 Ou, no console do navegador:
 
 ```js
-localStorage.removeItem("schesman_site_v1");
+localStorage.removeItem("escritorio_site_v1");
 location.reload();
 ```
 
@@ -317,7 +319,7 @@ Confira se o arquivo tem até 400 KB e está em PNG, JPG, WEBP ou SVG.
 Como os dados ficam no navegador, será necessário limpar a chave do site ou importar um backup. Em último caso, no console do navegador:
 
 ```js
-localStorage.removeItem("schesman_site_v1");
+localStorage.removeItem("escritorio_site_v1");
 location.reload();
 ```
 
