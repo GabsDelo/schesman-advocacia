@@ -10,13 +10,13 @@ O projeto foi feito apenas com **HTML, CSS e JavaScript**, sem back-end e sem ba
 
 ## Site online
 
-> **Publicação desativada em 19/11/2026.** O site foi retirado do ar enquanto o retorno do cliente é aguardado. O código, os arquivos e o histórico continuam no repositório. Para reativar, veja a seção 7.
+> **Publicação reativada em 26/11/2026.** O site voltou a ficar disponível para visualização pública, com o conteúdo genérico. Para atualizar o conteúdo, veja a seção 7.
 
-- **Endereço de publicação:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
-- **Repositório:** `https://github.com/SEU-USUARIO/SEU-REPOSITORIO`
-- **Origem da publicação:** branch `main`, pasta `docs/` (quando ativada)
+- **Endereço de publicação:** `https://gabsdelo.github.io/schesman-advocacia/`
+- **Repositório:** `https://github.com/GabsDelo/schesman-advocacia`
+- **Origem da publicação:** branch `main`, pasta `docs/`
 
-> Substitua `SEU-USUARIO` e `SEU-REPOSITORIO` pelos dados do repositório que será usado.
+> Para reutilizar o projeto com outro cliente, troque o nome do repositório nos endereços acima e ajuste a marca pelo painel administrativo.
 
 A pasta `docs/` contém apenas a versão pública do site. O painel administrativo (`admin.html`) **não é publicado**, para não expor a área restrita. O painel continua disponível localmente pelo `iniciar-site.bat`.
 
@@ -201,8 +201,8 @@ Chaves usadas no navegador:
 
 O site está publicado no **GitHub Pages**:
 
-- **URL:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
-- **Repositório:** `https://github.com/SEU-USUARIO/SEU-REPOSITORIO`
+- **URL:** `https://gabsdelo.github.io/schesman-advocacia/`
+- **Repositório:** `https://github.com/GabsDelo/schesman-advocacia`
 - **Configuração:** branch `main`, pasta `/docs`
 
 Para atualizar o site publicado:
